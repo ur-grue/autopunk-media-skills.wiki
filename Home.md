@@ -84,7 +84,7 @@ That's the entire process.
 
 ## Links
 
-- [[Repository](https://github.com/ur-grue/autopunk-media-skills)](https://github.com/ur-grue/autopunk-media-skills)
-- [[Roadmap](https://github.com/ur-grue/autopunk-media-skills/blob/main/ROADMAP.md)](https://github.com/ur-grue/autopunk-media-skills/blob/main/ROADMAP.md)
-- [[Changelog](https://github.com/ur-grue/autopunk-media-skills/blob/main/CHANGELOG.md)](https://github.com/ur-grue/autopunk-media-skills/blob/main/CHANGELOG.md)
-- [[License (MIT)](https://github.com/ur-grue/autopunk-media-skills/blob/main/LICENSE)](https://github.com/ur-grue/autopunk-media-skills/blob/main/LICENSE)
+- [[Repository](https://github.com/ur-grue/autopunk-media-skills)]
+- [[Roadmap](https://github.com/ur-grue/autopunk-media-skills/blob/main/ROADMAP.md)]
+- [[Changelog](https://github.com/ur-grue/autopunk-media-skills/blob/main/CHANGELOG.md)]
+- [[License (MIT)](https://github.com/ur-grue/autopunk-media-skills/blob/main/LICENSE)]
