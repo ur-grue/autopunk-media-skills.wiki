@@ -2,15 +2,15 @@
 
 ## Documentation
 
-- [[Home](https://claude.ai/chat/Home)](Home)
-- [[Getting Started](https://claude.ai/chat/Getting-Started)](Getting-Started)
-- [[How Skills Work](https://claude.ai/chat/How-Skills-Work)](How-Skills-Work)
-- [[Skill Library](https://claude.ai/chat/Skill-Library)](Skill-Library)
-- [[Workflows](https://claude.ai/chat/Workflows)](Workflows)
-- [[Writing Better Inputs](https://claude.ai/chat/Writing-Better-Inputs)](Writing-Better-Inputs)
-- [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
-- [[Contributing](https://claude.ai/chat/Contributing)](Contributing)
-- [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
+- [[Home]]
+- [[Getting Started|Getting-Started]]
+- [[How Skills Work|How-Skills-Work]]
+- [[Skill Library|Skill-Library]]
+- [[Workflows]]
+- [[Writing Better Inputs|Writing-Better-Inputs]]
+- [[Troubleshooting]]
+- [[Contributing]]
+- [[FAQ]]
 
 ## Repository
 
